@@ -5,8 +5,6 @@ import json
 import re
 import zlib
 
-import numpy as np
-
 FALLBACK = "I don't have the information. Please contact support."
 REFUSAL = "I can only help with telecom questions."
 INVENTED = "Your plan includes a 20 percent loyalty discount this month."

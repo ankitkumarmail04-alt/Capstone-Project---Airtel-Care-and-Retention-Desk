@@ -32,11 +32,11 @@ class MockTicketAPI:
             return FakeResponse(401, {"error": "unauthorized"})
         if per_page > 100 or page < 1:
             return FakeResponse(400, {"error": "bad request"})
-        if self.calls % 9 == 0:
+        if self.calls % 9 == 0:                                   # every 9th call is rate limited
             return FakeResponse(429, {"error": "too many requests"}, {"Retry-After": "2"})
-        if self.calls == 14:
+        if self.calls == 14:                                      # one read timeout, on call 14 only
             raise requests.exceptions.Timeout("simulated read timeout")
         start = (page - 1) * per_page
-        if page >= 8:
+        if page >= 8:                  # records were inserted while paging: page 8 starts 12 rows early
             start -= 12
         return FakeResponse(200, self.store[start:start + per_page])
