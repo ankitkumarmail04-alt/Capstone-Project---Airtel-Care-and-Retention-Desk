@@ -1,0 +1,9 @@
+{
+  "base_churn_rate": 0.13860971524288107,
+  "urgency_only_distinct_subscribers": 25,
+  "urgency_only_churn_rate": 0.12,
+  "risk_aware_distinct_subscribers": 23,
+  "risk_aware_churn_rate": 0.6086956521739131,
+  "risk_aware_lift": 4.3914357020885335,
+  "urgency_only_low_band_tickets": 17
+}

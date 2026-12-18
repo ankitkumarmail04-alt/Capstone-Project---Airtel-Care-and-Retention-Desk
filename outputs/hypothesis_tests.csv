@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,One-sample mean resolution against 24 hours,7.304176284104493,3491,3.4391931805542524e-13,reject_H0
+T2,Weekday versus weekend mean resolution,-1.3413185632874682,3490,0.17990432259572067,fail_to_reject_H0
+T3,Paired agent hours before minus after,4.818961631162931,29,4.194968268798847e-05,reject_H0
+T4,One-way ANOVA across four metro cities,12.381246932660213,3,4.9639262232253955e-08,reject_H0
+T5,Chi-square independence of metro city and channel,42.39083903174848,6,1.53930138850566e-07,reject_H0
